@@ -1,6 +1,6 @@
 Welcome to the Proxcord wiki!
 
-核心 Core Mechanics ( The "Engine")
+Core Mechanics (The "Engine")
 Proximity Voice Chat: Automatically moves Minecraft players into a specific Discord Voice Channel when they are near others.
 
 DiscordSRV Integration: Hooks directly into DiscordSRV to link Minecraft accounts to Discord accounts securely.
