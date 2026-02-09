@@ -5,3 +5,4 @@ Placeholder        | Output | Description
 
 %proxcord_id%     | 123456   / None | Displays the player's Discord User ID.
 
+Want to hook into Proxcord? Add the JAR to your build path.
