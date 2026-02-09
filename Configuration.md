@@ -15,16 +15,3 @@ proximity:
   Lower = Faster detection but more CPU usage.
   scan-interval-ticks: 20
 
-messages.yml:
-
-
-prefix: "<gradient:blue:aqua>[Proxcord] </gradient>"
-
-
-no-permission: "&cYou don't have permission!"
-
-
-status-linked: "&aLinked"
-
-
-status-unlinked: "&cNot Linked"
