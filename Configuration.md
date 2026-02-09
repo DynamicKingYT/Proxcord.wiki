@@ -1,4 +1,5 @@
 config.yml:
+
 discord:
   # The ID of your Discord Server (Right-click Server icon -> Copy ID)
   guild-id: "123456789012345678"
