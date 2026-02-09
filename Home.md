@@ -1,15 +1,21 @@
-📘 Proxcord Wiki
-Proxcord is an advanced, enterprise-grade Proximity Voice Chat bridge between Minecraft and Discord. It automatically detects when players are near each other in-game and moves them into a dedicated voice channel on Discord.
+# 🎙️ Proxcord: Enterprise Proximity Voice
 
-🚀 Features
-Smart Proximity Detection: optimized scanner detects nearby players without lag.
+> [!TIP]
+> **New to Proxcord?** Start with the [Installation Guide](Configuration) to get set up in under 5 minutes.
 
-DiscordSRV Integration: Securely links Minecraft and Discord accounts.
+**Proxcord** is an advanced bridge between **Minecraft** and **Discord**. It automatically detects when players are near each other in-game and moves them into a dedicated voice channel on Discord. It is designed for **performance**, **security**, and **ease of use**.
 
-Full Localization: Translate every message with Hex/Gradient color support.
+---
 
-PlaceholderAPI Support: Display status (Linked/Not Linked) on scoreboards.
+## 🧠 Logic Flow (How it Works)
+This diagram explains the decision-making process Proxcord uses every tick.
 
-Developer API: Custom events for other plugins to hook into.
-
-Zero-Lag Architecture: Runs heavy logic asynchronously.
+```mermaid
+graph TD
+    A[Player Joins] --> B{Is Account Linked?}
+    B -- No --> C[❌ Send 'Link Account' Message]
+    B -- Yes --> D{Is in Discord Voice?}
+    D -- No --> E[💤 Do Nothing (Wait)]
+    D -- Yes --> F{Is Near Another Player?}
+    F -- Yes --> G[🔥 **MOVE** to Proximity Channel]
+    F -- No --> H[🏠 **RETURN** to Lobby Channel]
