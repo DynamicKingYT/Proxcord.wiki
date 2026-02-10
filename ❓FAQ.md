@@ -13,3 +13,11 @@ A: Currently, this is a Spigot/Paper plugin only.
 Q: I see "DiscordSRV is missing" in the console.
 
 A: You must install DiscordSRV for Proxcord to function. It handles the account linking security.
+
+<br>
+
+<div align="center">
+
+[**⬅️ 📝 Placeholders**](Placeholders) &nbsp; | &nbsp; [**🏠 Back to Home**](Home)
+
+</div>
