@@ -1,6 +1,6 @@
 ---
 
-### 4. `Localization.md`
+
 *Explains how to translate messages.*
 
 ```markdown
