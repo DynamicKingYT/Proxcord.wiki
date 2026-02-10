@@ -1,7 +1,7 @@
 # 🎙️ Proxcord: Enterprise Proximity Voice
 
 > [!TIP]
-> **New to Proxcord?** Start with the [Installation Guide](Configuration) to get set up in under 5 minutes.
+> **New to Proxcord?** Start with the [Configuration Guide](Configuration) to get set up in under 5 minutes.
 
 **Proxcord** is an advanced bridge between **Minecraft** and **Discord**. It automatically detects when players are near each other in-game and moves them into a dedicated voice channel on Discord. It is designed for **performance**, **security**, and **ease of use**.
 
