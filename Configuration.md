@@ -1,5 +1,3 @@
-### 3. `Configuration.md`
-*Explains the config file.*
 
 ```markdown
 # ⚙️ Configuration
