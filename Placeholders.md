@@ -15,6 +15,6 @@ If you use **PlaceholderAPI**, you can use these variables in any plugin (Tab, S
 
 <div align="center">
 
-[**⬅️ 🔌 Developer API**](Developer-API) &nbsp; | &nbsp; [**Next: ❓ FAQ & Errors **](❓ FAQ)
+[**⬅️ 🔌 Developer API**](Developer-API) &nbsp; | &nbsp; [**Next: ❓ FAQ & Errors **](❓FAQ)
 
 </div>
