@@ -21,12 +21,12 @@ graph TD
     F -- No --> H["🏠 RETURN to Lobby Channel"]
 
 
-Feature | Description
--- | --
+Feature             | Description
+
 ⚡ Zero-Lag Scanner | Runs asynchronously to ensure your server TPS never drops, even with 100+ players.
-🔒 Secure Linking | Powered by DiscordSRV to ensure no one can spoof their identity.
-🌍 Global Ready | Full messages.yml support with Hex Colors (&#FF0000) and Gradients.
-🔌 Developer API | Fire custom events when players join voice or link accounts.
+🔒 Secure Linking   | Powered by DiscordSRV to ensure no one can spoof their identity.
+🌍 Global Ready     | Full messages.yml support with Hex Colors (&#FF0000) and Gradients.
+🔌 Developer API    | Fire custom events when players join voice or link accounts.
 
 
 📥 Installation Quick-Start
