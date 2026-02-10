@@ -12,10 +12,10 @@ This diagram explains the decision-making process Proxcord uses every tick.
 
 ```mermaid
 graph TD
-    A[Player Joins] --> B{Is Account Linked?}
-    B -- No --> C[❌ Send 'Link Account' Message]
-    B -- Yes --> D{Is in Discord Voice?}
-    D -- No --> E[💤 Do Nothing (Wait)]
-    D -- Yes --> F{Is Near Another Player?}
-    F -- Yes --> G[🔥 **MOVE** to Proximity Channel]
-    F -- No --> H[🏠 **RETURN** to Lobby Channel]
+    A["Player Joins"] --> B{"Is Account Linked?"}
+    B -- No --> C["❌ Send 'Link Account' Message"]
+    B -- Yes --> D{"Is in Discord Voice?"}
+    D -- No --> E["💤 Do Nothing (Wait)"]
+    D -- Yes --> F{"Is Near Another Player?"}
+    F -- Yes --> G["🔥 MOVE to Proximity Channel"]
+    F -- No --> H["🏠 RETURN to Lobby Channel"]
