@@ -1,6 +1,3 @@
-### 7. `Placeholders.md`
-*For PlaceholderAPI support.*
-
 ```markdown
 # 📝 Placeholders
 
@@ -13,3 +10,11 @@ If you use **PlaceholderAPI**, you can use these variables in any plugin (Tab, S
 
 > [!TIP]
 > Use `%proxcord_status%` on your scoreboard to encourage players to link their accounts!
+```
+<br>
+
+<div align="center">
+
+[**⬅️ 🔌 Developer API**](Developer-API) &nbsp; | &nbsp; [**Next: ❓ FAQ & Errors ➡️**](FAQ)
+
+</div>
