@@ -7,7 +7,7 @@
 
 ---  
 
-## 🧠 How It Works (Logic Flow)
+
 <html>
 <body>
 <!--StartFragment-->
@@ -19,7 +19,7 @@
 <!--EndFragment-->
 </body>
 </html>
-
+## 🧠 How It Works (Logic Flow)
 ```mermaid
 graph TD
     A["Player Joins"] --> B{"Is Account Linked?"}
