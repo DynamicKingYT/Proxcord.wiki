@@ -12,10 +12,9 @@
 <body>
 <!--StartFragment-->
 ⚡ Zero‑Lag Scanner | Runs asynchronously so the server TPS never drops, even with 100+ players.
--- | --
-🔒 Secure Linking | Uses DiscordSRV to guarantee that no one can spoof their identity.
-🌍 Global Ready | Full messages.yml support with hex colours (&#FF0000) and gradients.
-🔌 Developer API | Fires custom events when players join voice channels or link accounts.
+🔒 Secure Linking   | Uses DiscordSRV to guarantee that no one can spoof their identity.
+🌍 Global Ready     | Full messages.yml support with hex colours (&#FF0000) and gradients.
+🔌 Developer API    | Fires custom events when players join voice channels or link accounts.
 
 <!--EndFragment-->
 </body>
