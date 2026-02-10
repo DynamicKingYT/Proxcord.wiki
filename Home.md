@@ -20,6 +20,7 @@ graph TD
     F -- Yes --> G["🔥 MOVE to Proximity Channel"]
     F -- No --> H["🏠 RETURN to Lobby Channel"]
 
+
 📥 Installation Quick-Start
 Download Proxcord.jar and drop it into /plugins.
 
