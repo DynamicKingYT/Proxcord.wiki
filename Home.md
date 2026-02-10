@@ -18,4 +18,3 @@ graph TD
     F -- Yes --> G["🔥 MOVE to Proximity Channel"]
     F -- No --> H["🏠 RETURN to Lobby Channel"]
 
-🚀 Features & Installation Quick‑Start
