@@ -1,7 +1,7 @@
 ---
 
 
-*Explains how to translate messages.*
+
 
 ```markdown
 # 💬 Localization
