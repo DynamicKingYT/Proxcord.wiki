@@ -1,7 +1,5 @@
 ---
 
-### 5. `Permissions.md`
-*Lists commands and permissions.*
 
 ```markdown
 # 🔒 Permissions & Commands
