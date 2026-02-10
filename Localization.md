@@ -38,3 +38,11 @@ status-unlinked: "&cNot Linked"
 
 > [!NOTE]
 > Operators (`/op`) have all permissions by default.
+```
+<br>
+
+<div align="center">
+
+[**⬅️ ⚙️ Configuration**](Configuration) &nbsp; | &nbsp; [**Next: 🔒 Permissions ➡️**](Permissions)
+
+</div>
