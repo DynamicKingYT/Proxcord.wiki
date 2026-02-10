@@ -3,6 +3,7 @@
 > **TIP:** New to Proxcord? Start with the [Configuration Guide](Configuration) to get set up in under 5 minutes.
 
 **Proxcord** is an advanced bridge between **Minecraft** and **Discord**. It automatically detects when players are near each other in‑game and moves them into a dedicated voice channel on Discord. The plugin focuses on **performance**, **security**, and **ease of use**.
+
 🚀 Features & Installation Quick‑Start
 
 ---  
