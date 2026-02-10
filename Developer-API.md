@@ -36,3 +36,11 @@ Set<UUID> nearbyPlayers = ProximityManager.getNearby(player);
 if (!nearbyPlayers.isEmpty()) {
     // There are players nearby!
 }
+
+<br>
+
+<div align="center">
+
+[**⬅️ 🔒 Permissions**](Permissions) &nbsp; | &nbsp; [**Next: 📝 Placeholders ➡️**](Placeholders)
+
+</div>
