@@ -6,7 +6,6 @@
 
 🚀 Features & Installation Quick‑Start
 
----  
 
 ⚡ Zero‑Lag Scanner | Runs asynchronously so the server TPS never drops, even with 100+ players.
 
