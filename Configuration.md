@@ -24,3 +24,11 @@ proximity:
   # Lower = Faster detection but more CPU usage.
   # Recommended: 20 for small servers, 40 for large servers.
   scan-interval-ticks: 20
+
+<br>
+
+<div align="center">
+
+[**⬅️ 🏠 Home**](Home) &nbsp; | &nbsp; [**Next: 💬 Localization ➡️**](Localization)
+
+</div>
