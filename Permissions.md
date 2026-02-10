@@ -11,3 +11,11 @@
 
 > [!NOTE]
 > Operators (`/op`) have all permissions by default.
+```
+<br>
+
+<div align="center">
+
+[**⬅️ 💬 Localization**](Localization) &nbsp; | &nbsp; [**Next: 🔌 Developer API ➡️**](Developer-API)
+
+</div>
