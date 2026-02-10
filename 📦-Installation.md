@@ -1,13 +1,12 @@
-Prerequisites:
+📥 Installation Quick-Start
+Download Proxcord.jar and drop it into /plugins.
 
-[DiscordSRV]-(https://www.spigotmc.org/resources/discordsrv.18494/) (Required)
-[GeyserMC]---(https://geysermc.org/download/) (Required)
-[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional, for scoreboards)
+Ensure you have [DiscordSRV](https://www.google.com/search?q=https://spigotmc.org/resources/discordsrv.18494/&authuser=1) installed.
 
-Download Proxcord-Free.jar and drop it into your /plugins folder.
+Restart the server.
 
-Restart your server.
+Edit plugins/Proxcord/config.yml to set your Guild ID and Voice Channel ID.
 
-Configure config.yml (see Configuration Section).
+Run /voice reload.
 
-Run /voice reload to apply changes.
+[!WARNING] Common Error: If the bot isn't moving players, make sure the Discord Bot Role has the Move Members permission in your Discord Server settings!
