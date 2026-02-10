@@ -18,16 +18,25 @@
 
 📥 Installation Steps
 Download Proxcord.jar and drop it into your server’s /plugins folder.
+
 Install DiscordSRV (e.g., from [DiscordSRV on Spigot](https://spigotmc.org/resources/discordsrv.18494/)).
+
 Restart the server to generate the configuration files.
+
 Open plugins/Proxcord/config.yml and set:
+
 guild-id – your Discord server’s ID.
+
 voice-channel-id – the ID of the voice channel Proxcord should manage.
+
 Run the command /voice reload in‑game (or use the console) to apply the changes.
+
+
 ⚠️ WARNING: If players aren’t being moved, double‑check that the bot’s Discord role has the Move Members permission in your server’s role settings.
 
 Enjoy seamless proximity voice chat on your Minecraft‑Discord community!
 If you run into any issues, consult the Troubleshooting Guide [blocked] or open an issue on the repository.
+
 
 ## 🧠 How It Works (Logic Flow)
 
@@ -41,3 +50,12 @@ graph TD
     F -- Yes --> G["🔥 MOVE to Proximity Channel"]
     F -- No --> H["🏠 RETURN to Lobby Channel"]
 
+
+
+<br>
+
+<div align="right">
+
+[**Next: ⚙️ Configuration ➡️**](Configuration)
+
+</div>
