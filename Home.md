@@ -20,6 +20,7 @@
 </body>
 </html>
 ## 🧠 How It Works (Logic Flow)
+
 ```mermaid
 graph TD
     A["Player Joins"] --> B{"Is Account Linked?"}
