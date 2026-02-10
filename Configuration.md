@@ -25,6 +25,7 @@ proximity:
   # Recommended: 20 for small servers, 40 for large servers.
   scan-interval-ticks: 20
 
+
 <br>
 
 <div align="center">
