@@ -17,4 +17,4 @@
 
 ---
 ![Status](https://img.shields.io/badge/Status-Stable-green?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue?style=for-the-badge)
